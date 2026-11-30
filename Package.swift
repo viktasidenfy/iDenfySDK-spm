@@ -6,10 +6,10 @@ import PackageDescription
 let version = "9.3.0"
 
 enum Checksums {
-    static let iDenfyInternalLoggerChecksum = "a43b53d2514353caca0b53cba2212bfc597bad53353dcf6bd7444411ca098f03"
-    static let idenfyviewsChecksum = "a9c3c97011a59dc98587a02cfdd887093322cfb46be01121cee64dfa3ac55b51"
-    static let iDenfySDKChecksum = "eed9ed35a2805d196861dea8e90bfed2cd1ebffee2dc2e7d26ca833ec0a58070"
-    static let idenfycoreChecksum = "0e0bc37e09e4da1fcca87e32387bab3ce00e4ba787b1e52286580f87552f3f45"
+    static let iDenfyInternalLoggerChecksum = "6658fcbd824f596b0e0ea8518b06b817d57fa6e4db71aa23109f37ac29dec5a5"
+    static let idenfyviewsChecksum = "5eed6f4eb15ede96b712553d8ca746ff7d001535a90a143b28954b413e45f406"
+    static let iDenfySDKChecksum = "3866fa0ce7f66d051e6c68ca710f78e7d0c20f09247f4c4d00d980c95757645d"
+    static let idenfycoreChecksum = "1578e051851f18663078cc8ebe49427d5e706e4d88eb64d6ec9000e8a2b58139"
 }
 
 let package = Package(
