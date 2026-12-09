@@ -10,6 +10,7 @@ enum Checksums {
     static let idenfyviewsChecksum = "203fe2447cfa6e3ef50b6b90af22c14e054e3d5dc67aeeeb9cea24227d521244"
     static let iDenfySDKChecksum = "a14da97ad656d70b922f93aa1f4e80d278fed3c9dfef52cec8eb67bb9dc6284f"
     static let idenfycoreChecksum = "adc004450dcd69b86b4068dc5ab9e7e8b4ee9cb2c6321b9bcc043a34263a2a2f"
+    static let idenfyGeolocationChecksum = "0000000000000000000000000000000000000000000000000000000000000000"
 }
 
 let package = Package(
@@ -23,6 +24,10 @@ let package = Package(
         .library(
             name: "iDenfySDK",
             targets: ["iDenfySDKTarget"]),
+        // Optional - add it to the app target only when the geolocation step is used
+        .library(
+            name: "iDenfyGeolocation",
+            targets: ["idenfyGeolocation"]),
     ],
     dependencies: [
         .package(url: "https://github.com/airbnb/lottie-spm.git", from: "4.5.0"),
@@ -87,5 +92,7 @@ let package = Package(
                       url: "https://s3.eu-west-1.amazonaws.com/prod-ivs-sdk.builds/ios-sdk/\(version)/spm/IdenfySDK/iDenfySDK.zip", checksum: Checksums.iDenfySDKChecksum),
         .binaryTarget(name: "idenfycore",
                       url: "https://s3.eu-west-1.amazonaws.com/prod-ivs-sdk.builds/ios-sdk/\(version)/spm/IdenfySDK/idenfycore.zip", checksum: Checksums.idenfycoreChecksum),
+        .binaryTarget(name: "idenfyGeolocation",
+                      url: "https://s3.eu-west-1.amazonaws.com/prod-ivs-sdk.builds/ios-sdk/\(version)/spm/IdenfyGeolocation/idenfyGeolocation.zip", checksum: Checksums.idenfyGeolocationChecksum),
     ]
 )
